@@ -563,11 +563,11 @@
               "key": "f48",
               "defaultValue": null,
               "defaultResourceName": null,
-              "visible": "values('Include Family Members')===\"Yes\" && !form('review')",
+              "visible": false,
               "enabled": true,
               "required": false,
               "requiredMessage": null,
-              "omitWhenHidden": true,
+              "omitWhenHidden": false,
               "pattern": null,
               "constraints": [],
               "events": [
