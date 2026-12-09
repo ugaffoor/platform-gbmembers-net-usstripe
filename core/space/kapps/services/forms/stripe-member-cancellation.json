@@ -71,7 +71,7 @@
       "name": "Members",
       "order": [],
       "parameters": [],
-      "qualification": "Active Members",
+      "qualification": "Get Active and Frozen Members",
       "status": "Active"
     }
   ],
